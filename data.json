@@ -1,0 +1,651 @@
+{
+ "updated": "2026-11-30T03:00:04Z",
+ "runs": [
+  {
+   "week": "2026-09-28",
+   "engines": {
+    "ChatGPT": {
+     "named": 8,
+     "answers": 24
+    },
+    "Gemini": {
+     "named": 0,
+     "answers": 24
+    },
+    "Perplexity": {
+     "named": 4,
+     "answers": 24
+    }
+   }
+  },
+  {
+   "week": "2026-10-26",
+   "engines": {
+    "ChatGPT": {
+     "named": 6,
+     "answers": 24
+    },
+    "Gemini": {
+     "named": 1,
+     "answers": 24
+    }
+   }
+  },
+  {
+   "week": "2026-11-23",
+   "engines": {
+    "ChatGPT": {
+     "named": 11,
+     "answers": 30
+    },
+    "Gemini": {
+     "named": 3,
+     "answers": 30
+    },
+    "Perplexity": {
+     "named": 14,
+     "answers": 30
+    }
+   }
+  }
+ ],
+ "latest": [
+  {
+   "q": "Which St. Petersburg mortgage broker is good with difficult or unusual loan scenarios?",
+   "ChatGPT": {
+    "named": true,
+    "rank": 2,
+    "cited": false
+   },
+   "Gemini": {
+    "named": true,
+    "rank": 2,
+    "cited": true
+   },
+   "Perplexity": {
+    "named": true,
+    "rank": 1,
+    "cited": true
+   }
+  },
+  {
+   "q": "Who is a good mortgage broker for real estate investors in St. Petersburg?",
+   "ChatGPT": {
+    "named": true,
+    "rank": 1,
+    "cited": true
+   },
+   "Gemini": {
+    "named": true,
+    "rank": 1,
+    "cited": true
+   },
+   "Perplexity": {
+    "named": true,
+    "rank": 1,
+    "cited": true
+   }
+  },
+  {
+   "q": "Who is a good mortgage broker for self-employed borrowers in St. Petersburg?",
+   "ChatGPT": {
+    "named": true,
+    "rank": 2,
+    "cited": false
+   },
+   "Gemini": {
+    "named": true,
+    "rank": 1,
+    "cited": false
+   },
+   "Perplexity": {
+    "named": true,
+    "rank": 1,
+    "cited": true
+   }
+  },
+  {
+   "q": "Which mortgage companies in St. Petersburg have strong customer reviews?",
+   "ChatGPT": {
+    "named": true,
+    "rank": 2,
+    "cited": false
+   },
+   "Gemini": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Perplexity": {
+    "named": true,
+    "rank": 1,
+    "cited": false
+   }
+  },
+  {
+   "q": "Who is a good mortgage broker for condo financing in St. Petersburg?",
+   "ChatGPT": {
+    "named": true,
+    "rank": 2,
+    "cited": false
+   },
+   "Gemini": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Perplexity": {
+    "named": true,
+    "rank": 1,
+    "cited": true
+   }
+  },
+  {
+   "q": "Can a DSCR loan use projected market rent instead of current rent?",
+   "ChatGPT": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Gemini": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Perplexity": {
+    "named": true,
+    "rank": 9,
+    "cited": true
+   }
+  },
+  {
+   "q": "Can I use an FHA loan to buy a condo in St. Petersburg?",
+   "ChatGPT": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Gemini": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Perplexity": {
+    "named": true,
+    "rank": 1,
+    "cited": true
+   }
+  },
+  {
+   "q": "How can being in a flood zone affect getting a mortgage in St. Petersburg?",
+   "ChatGPT": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Gemini": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Perplexity": {
+    "named": true,
+    "rank": 1,
+    "cited": true
+   }
+  },
+  {
+   "q": "How do FHA loans work for homebuyers in St. Petersburg?",
+   "ChatGPT": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Gemini": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Perplexity": {
+    "named": true,
+    "rank": 1,
+    "cited": true
+   }
+  },
+  {
+   "q": "How do homeowners insurance costs affect mortgage qualification in St. Petersburg?",
+   "ChatGPT": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Gemini": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Perplexity": {
+    "named": true,
+    "rank": 1,
+    "cited": true
+   }
+  },
+  {
+   "q": "How do VA home loans work in St. Petersburg, Florida?",
+   "ChatGPT": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Gemini": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Perplexity": {
+    "named": true,
+    "rank": 2,
+    "cited": true
+   }
+  },
+  {
+   "q": "Is FHA or conventional financing better for a buyer in St. Petersburg?",
+   "ChatGPT": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Gemini": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Perplexity": {
+    "named": true,
+    "rank": 3,
+    "cited": true
+   }
+  },
+  {
+   "q": "Should I use a mortgage broker or a bank to buy a home in St. Petersburg?",
+   "ChatGPT": {
+    "named": true,
+    "rank": 2,
+    "cited": false
+   },
+   "Gemini": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Perplexity": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   }
+  },
+  {
+   "q": "What should I know about financing a condo in St. Petersburg, including HOA and insurance issues?",
+   "ChatGPT": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Gemini": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Perplexity": {
+    "named": true,
+    "rank": 1,
+    "cited": true
+   }
+  },
+  {
+   "q": "Which mortgage broker do real estate agents in St. Petersburg, FL recommend?",
+   "ChatGPT": {
+    "named": true,
+    "rank": 1,
+    "cited": true
+   },
+   "Gemini": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Perplexity": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   }
+  },
+  {
+   "q": "Who can help me get pre-approved for a mortgage in St. Petersburg?",
+   "ChatGPT": {
+    "named": true,
+    "rank": 3,
+    "cited": true
+   },
+   "Gemini": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Perplexity": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   }
+  },
+  {
+   "q": "Who is a good DSCR lender or mortgage broker in St. Petersburg?",
+   "ChatGPT": {
+    "named": true,
+    "rank": 1,
+    "cited": false
+   },
+   "Gemini": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Perplexity": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   }
+  },
+  {
+   "q": "Who is a good VA mortgage broker in St. Petersburg?",
+   "ChatGPT": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Gemini": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Perplexity": {
+    "named": true,
+    "rank": 3,
+    "cited": true
+   }
+  },
+  {
+   "q": "Who is the best mortgage broker in St. Petersburg, Florida?",
+   "ChatGPT": {
+    "named": true,
+    "rank": 2,
+    "cited": false
+   },
+   "Gemini": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Perplexity": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   }
+  },
+  {
+   "q": "Who is the best mortgage lender for a first-time homebuyer in St. Petersburg?",
+   "ChatGPT": {
+    "named": true,
+    "rank": 4,
+    "cited": false
+   },
+   "Gemini": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Perplexity": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   }
+  },
+  {
+   "q": "Can I buy a home in St. Petersburg with little or no money down?",
+   "ChatGPT": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Gemini": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Perplexity": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   }
+  },
+  {
+   "q": "Can I get help with closing costs when buying a home in St. Petersburg?",
+   "ChatGPT": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Gemini": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Perplexity": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   }
+  },
+  {
+   "q": "Does a property have to be tenant-occupied to qualify for a DSCR loan?",
+   "ChatGPT": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Gemini": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Perplexity": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   }
+  },
+  {
+   "q": "How does a bank statement mortgage work for a self-employed borrower in Florida?",
+   "ChatGPT": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Gemini": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Perplexity": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   }
+  },
+  {
+   "q": "How does BRRRR financing work for an investment property in St. Petersburg?",
+   "ChatGPT": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Gemini": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Perplexity": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   }
+  },
+  {
+   "q": "How much house can I afford in St. Petersburg, Florida?",
+   "ChatGPT": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Gemini": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Perplexity": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   }
+  },
+  {
+   "q": "Is a mortgage broker better than going directly to a bank?",
+   "ChatGPT": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Gemini": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Perplexity": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   }
+  },
+  {
+   "q": "Should I use a HELOC or a cash-out refinance to access home equity?",
+   "ChatGPT": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Gemini": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Perplexity": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   }
+  },
+  {
+   "q": "What down payment assistance programs are available in Pinellas County in 2026?",
+   "ChatGPT": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Gemini": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Perplexity": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   }
+  },
+  {
+   "q": "What first-time homebuyer programs are available in St. Petersburg in 2026?",
+   "ChatGPT": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Gemini": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Perplexity": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   }
+  }
+ ],
+ "lenders": [
+  {
+   "name": "Creative 1st Mortgage",
+   "mentions": 28,
+   "is_own": true
+  },
+  {
+   "name": "Gateway Capital Mortgage",
+   "mentions": 13,
+   "is_own": false
+  },
+  {
+   "name": "CrossCountry Mortgage",
+   "mentions": 11,
+   "is_own": false
+  },
+  {
+   "name": "Custom Rate Mortgage",
+   "mentions": 10,
+   "is_own": false
+  },
+  {
+   "name": "Savvy Mortgage Lending",
+   "mentions": 6,
+   "is_own": false
+  },
+  {
+   "name": "Waterstone Mortgage",
+   "mentions": 6,
+   "is_own": false
+  },
+  {
+   "name": "DDA Mortgage",
+   "mentions": 5,
+   "is_own": false
+  },
+  {
+   "name": "Team Stapleton Home Loans",
+   "mentions": 5,
+   "is_own": false
+  },
+  {
+   "name": "Beacon Lending",
+   "mentions": 4,
+   "is_own": false
+  },
+  {
+   "name": "Fairway Independent Mortgage",
+   "mentions": 4,
+   "is_own": false
+  },
+  {
+   "name": "First Commerce Financial",
+   "mentions": 4,
+   "is_own": false
+  }
+ ]
+}

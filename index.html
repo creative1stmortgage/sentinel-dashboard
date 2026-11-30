@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Sentinel AI Visibility | Creative 1st Mortgage</title>
+<style>
+:root {
+  --fg: #1d2330; --muted: #5d6676; --bg: #ffffff; --panel: #f6f7f9; --line: #e2e5ea;
+  --ok: #1f7a4d; --bad: #b3261e; --warn: #b26a00;
+  --c0: #2f6fdf; --c1: #d9822b; --c2: #2a9d8f; --grid: #eceef2;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--sans); font-size: 15px; line-height: 1.45; }
+.wrap { max-width: 1100px; margin: 0 auto; padding: 24px 20px 40px; display: grid; gap: 28px; }
+h1 { font-size: 26px; font-weight: 600; margin: 0; }
+h2 { font-size: 18px; font-weight: 600; margin: 0; }
+p { margin: 0; }
+.muted { color: var(--muted); font-size: 13px; }
+.take { font-size: 16px; max-width: 72ch; }
+.head { display: grid; gap: 8px; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; }
+.tile { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; display: grid; gap: 4px; }
+.tile .label { font-size: 13px; color: var(--muted); }
+.tile .big { font-size: 32px; font-weight: 600; font-variant-numeric: tabular-nums; line-height: 1.1; }
+.up { color: var(--ok); } .down { color: var(--bad); }
+section { display: grid; gap: 10px; min-width: 0; }
+.legend { display: flex; flex-wrap: wrap; gap: 16px; font-size: 13px; color: var(--muted); }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.legend i { width: 14px; height: 3px; border-radius: 2px; display: inline-block; }
+.chart { position: relative; }
+.chart svg { display: block; width: 100%; height: 260px; overflow: visible; }
+.chart text { fill: var(--muted); font-size: 12px; font-family: var(--sans); }
+.tip { position: absolute; pointer-events: none; background: #fff; border: 1px solid var(--line); box-shadow: 0 4px 14px rgba(0,0,0,.12); border-radius: 8px; padding: 6px 8px; font-size: 12px; white-space: nowrap; }
+.tablewrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 10px; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; font-variant-numeric: tabular-nums; }
+th, td { padding: 8px 10px; text-align: left; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--muted); font-weight: 600; background: var(--panel); }
+tr:last-child td { border-bottom: 0; }
+td.q { min-width: 240px; }
+.pill { display: inline-block; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--line); white-space: nowrap; }
+.pill.top { border-color: var(--ok); color: var(--ok); }
+.pill.named { border-color: var(--warn); }
+.pill.miss { color: var(--muted); }
+ul.gaps { margin: 0; padding-left: 1.2em; display: grid; gap: 4px; }
+.bars { display: grid; gap: 6px; }
+.bar { display: grid; grid-template-columns: minmax(130px, 34%) 1fr 3ch; gap: 10px; align-items: center; font-size: 13px; }
+.track { height: 12px; background: var(--grid); border-radius: 3px; overflow: hidden; }
+.fill { height: 100%; border-radius: 3px; background: #a7adb8; }
+.fill.own { background: var(--c0); }
+.n { text-align: right; font-variant-numeric: tabular-nums; }
+details { font-size: 13px; color: var(--muted); }
+details ul { margin: 8px 0 0; padding-left: 1.2em; display: grid; gap: 4px; max-width: 75ch; }
+.err { color: var(--bad); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="head">
+    <h1>Sentinel AI Visibility</h1>
+    <p class="take" id="take">Loading the latest results…</p>
+    <p class="muted">Creative 1st Mortgage in ChatGPT, Gemini and Perplexity answers to 30 St. Petersburg mortgage questions, asked weekly by Keyword.com. Latest run: <span id="lastrun">—</span>.</p>
+  </header>
+
+  <div class="tiles" id="tiles"></div>
+
+  <section>
+    <h2>Share of answers that name us, by week</h2>
+    <p class="muted">Each point is the share of that week's answers that named Creative 1st. Runs were monthly until 11/28 and weekly from then on.</p>
+    <div class="legend" id="legend"></div>
+    <div class="chart" id="chart"></div>
+  </section>
+
+  <section>
+    <h2>Where we stand on each question</h2>
+    <p class="muted">The newest answer for each question on each engine. "#1" is our place in the answer's list of companies; "cited" means it linked to our site.</p>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Question</th><th>ChatGPT</th><th>Gemini</th><th>Perplexity</th><th>Engines naming us</th></tr></thead>
+        <tbody id="grid"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>Questions no engine names us for</h2>
+    <p class="muted">These are the Authority Engine's topic list: a new post or a rewrite of an existing page.</p>
+    <ul class="gaps" id="gaps"></ul>
+  </section>
+
+  <section>
+    <h2>Mortgage companies named most, last 30 days</h2>
+    <p class="muted">How many answers named each lender. Government agencies, loan types and listing sites are left out.</p>
+    <div class="bars" id="lenders"></div>
+  </section>
+
+  <details>
+    <summary>How these numbers are counted</summary>
+    <ul>
+      <li>Keyword.com asks each question in the real ChatGPT, Gemini and Perplexity apps from the US, with web search on.</li>
+      <li>"Named" means the answer mentioned Creative 1st Mortgage, Ryan Speltz or creative1stmortgage.com.</li>
+      <li>AI answers change from run to run, so a one-week move of a few points can be noise. Look at the trend over several weeks.</li>
+      <li>The tiles and the question table use the newest answer for each question on each engine. The chart counts every answer in that week.</li>
+      <li>This page refreshes once a week after the Keyword.com run.</li>
+    </ul>
+  </details>
+</div>
+
+<script>
+(function () {
+  var ENG = ['ChatGPT', 'Gemini', 'Perplexity'];
+  var COL = { 'All engines': 'var(--fg)', ChatGPT: 'var(--c0)', Gemini: 'var(--c1)', Perplexity: 'var(--c2)' };
+  var $ = function (id) { return document.getElementById(id); };
+  var el = function (tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+  var pct = function (n, d) { return d ? Math.round(1000 * n / d) / 10 : null; };
+  var fmtDate = function (s) { var p = s.slice(0, 10).split('-'); var d = new Date(Date.UTC(+p[0], +p[1] - 1, +p[2])); return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' }); };
+  var fmtShort = function (s) { var p = s.split('-'); return new Date(Date.UTC(+p[0], +p[1] - 1, +p[2])).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' }); };
+
+  fetch('data.json?v=' + Date.now()).then(function (r) { return r.json(); }).then(draw).catch(function () {
+    $('take').textContent = 'The latest results did not load. Refresh the page to try again.';
+    $('take').className = 'take err';
+  });
+
+  function weekPct(run, eng) {
+    if (eng === 'All engines') {
+      var n = 0, a = 0;
+      ENG.forEach(function (e) { var x = run.engines[e]; if (x) { n += x.named; a += x.answers; } });
+      return a ? { pct: pct(n, a), named: n, answers: a } : null;
+    }
+    var x = run.engines[eng];
+    return x ? { pct: pct(x.named, x.answers), named: x.named, answers: x.answers } : null;
+  }
+
+  function draw(d) {
+    var grid = d.latest;
+    var scopes = ['All engines'].concat(ENG);
+    var byEng = scopes.map(function (s) {
+      var cells = [];
+      grid.forEach(function (g) { (s === 'All engines' ? ENG : [s]).forEach(function (e) { if (g[e]) cells.push(g[e]); }); });
+      var named = cells.filter(function (c) { return c.named; }).length;
+      var prev = null;
+      for (var i = d.runs.length - 2; i >= 0 && !prev; i--) { var w = weekPct(d.runs[i], s); if (w) prev = { pct: w.pct, week: d.runs[i].week }; }
+      return { s: s, named: named, answers: cells.length, pct: pct(named, cells.length), prev: prev };
+    });
+
+    var all = byEng[0];
+    var ranked = byEng.slice(1).filter(function (r) { return r.answers; }).sort(function (a, b) { return b.pct - a.pct; });
+    var engCount = function (g) { return ENG.filter(function (e) { return g[e] && g[e].named; }).length; };
+    var qNamed = grid.filter(function (g) { return engCount(g) > 0; }).length;
+    $('take').textContent = 'In the newest answers, AI named Creative 1st in ' + all.named + ' of ' + all.answers + ' (' + all.pct + '%), and on ' + qNamed + ' of ' + grid.length + ' questions at least one engine did. ' + ranked[0].s + ' names us most (' + ranked[0].pct + '%); ' + ranked[ranked.length - 1].s + ' least (' + ranked[ranked.length - 1].pct + '%).';
+    $('lastrun').textContent = new Date(d.updated).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'America/New_York' });
+
+    byEng.forEach(function (r) {
+      var t = el('div', 'tile');
+      t.append(el('div', 'label', r.s === 'All engines' ? 'All engines, latest answers' : r.s));
+      t.append(el('div', 'big', r.pct == null ? '—' : r.pct + '%'));
+      t.append(el('div', 'muted', 'named in ' + r.named + ' of ' + r.answers + ' answers'));
+      var c = el('div', 'muted');
+      if (r.prev && r.pct != null) {
+        var diff = Math.round((r.pct - r.prev.pct) * 10) / 10;
+        c.textContent = (diff > 0 ? '+' : diff < 0 ? '−' : '±') + Math.abs(diff) + ' pts vs week of ' + fmtDate(r.prev.week);
+        c.className = 'muted ' + (diff > 0 ? 'up' : diff < 0 ? 'down' : '');
+      } else c.textContent = 'First week tracked';
+      t.append(c);
+      $('tiles').append(t);
+    });
+
+    scopes.forEach(function (s) { var sp = el('span'); var i = el('i'); i.style.background = COL[s]; sp.append(i, document.createTextNode(s)); $('legend').append(sp); });
+    chart(d.runs, scopes);
+
+    var sorted = grid.slice().sort(function (a, b) { return engCount(b) - engCount(a) || a.q.localeCompare(b.q); });
+    sorted.forEach(function (g) {
+      var tr = el('tr');
+      tr.append(el('td', 'q', g.q));
+      ENG.forEach(function (e) {
+        var c = g[e], td = el('td'), label, cls;
+        if (!c) { label = 'Not run'; cls = 'miss'; }
+        else if (c.named) { label = '#' + c.rank + (c.cited ? ' · cited' : ''); cls = c.rank === 1 ? 'top' : 'named'; }
+        else { label = c.cited ? 'Cited only' : 'Not named'; cls = 'miss'; }
+        td.append(el('span', 'pill ' + cls, label));
+        tr.append(td);
+      });
+      tr.append(el('td', null, engCount(g) + ' of 3'));
+      $('grid').append(tr);
+    });
+
+    var gaps = sorted.filter(function (g) { return engCount(g) === 0; });
+    if (!gaps.length) $('gaps').append(el('li', null, 'None. Every question has at least one engine naming us.'));
+    gaps.forEach(function (g) { $('gaps').append(el('li', null, g.q)); });
+
+    var max = Math.max.apply(null, d.lenders.map(function (l) { return l.mentions; }).concat([1]));
+    d.lenders.forEach(function (l) {
+      var row = el('div', 'bar');
+      var name = el('div', null, l.name + (l.is_own ? ' (us)' : ''));
+      if (l.is_own) name.style.fontWeight = '600';
+      var track = el('div', 'track'), fill = el('div', 'fill' + (l.is_own ? ' own' : ''));
+      fill.style.width = (100 * l.mentions / max) + '%';
+      track.append(fill);
+      row.append(name, track, el('div', 'n', String(l.mentions)));
+      $('lenders').append(row);
+    });
+  }
+
+  function chart(runs, scopes) {
+    var box = $('chart'), W = box.clientWidth || 700, H = 260, m = { t: 12, r: 48, b: 28, l: 40 };
+    var NS = 'http://www.w3.org/2000/svg';
+    var svg = document.createElementNS(NS, 'svg');
+    svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+    svg.setAttribute('role', 'img');
+    svg.setAttribute('aria-label', 'Line chart of the weekly share of AI answers that name Creative 1st, for all engines and for ChatGPT, Gemini and Perplexity');
+    var mk = function (tag, attrs) { var e = document.createElementNS(NS, tag); for (var k in attrs) e.setAttribute(k, attrs[k]); svg.append(e); return e; };
+    var t = runs.map(function (r) { return Date.parse(r.week + 'T00:00:00Z'); });
+    var t0 = Math.min.apply(null, t), t1 = Math.max.apply(null, t);
+    if (t0 === t1) { t0 -= 7 * 864e5; t1 += 7 * 864e5; }
+    var maxP = 0;
+    runs.forEach(function (r) { scopes.forEach(function (s) { var w = weekPct(r, s); if (w && w.pct > maxP) maxP = w.pct; }); });
+    var yMax = Math.max(50, Math.ceil(maxP / 10) * 10);
+    var x = function (v) { return m.l + (v - t0) / (t1 - t0) * (W - m.l - m.r); };
+    var y = function (v) { return H - m.b - v / yMax * (H - m.t - m.b); };
+    for (var g = 0; g <= yMax; g += 10) {
+      mk('line', { x1: m.l, x2: W - m.r, y1: y(g), y2: y(g), stroke: 'var(--grid)' });
+      var lt = mk('text', { x: m.l - 6, y: y(g) + 4, 'text-anchor': 'end' }); lt.textContent = g + '%';
+    }
+    mk('line', { x1: m.l, x2: W - m.r, y1: H - m.b, y2: H - m.b, stroke: '#c9ced6' });
+    var step = Math.max(1, Math.ceil(runs.length / Math.max(2, Math.floor(W / 90))));
+    runs.forEach(function (r, i) { if (i % step) return; var xt = mk('text', { x: x(t[i]), y: H - 8, 'text-anchor': 'middle' }); xt.textContent = fmtShort(r.week); });
+    var tip = el('div', 'tip'); tip.hidden = true;
+    scopes.forEach(function (s) {
+      var pts = [];
+      runs.forEach(function (r, i) { var w = weekPct(r, s); if (w) pts.push({ x: x(t[i]), y: y(w.pct), w: w, week: r.week }); });
+      if (!pts.length) return;
+      mk('path', { d: pts.map(function (p, i) { return (i ? 'L' : 'M') + p.x + ',' + p.y; }).join(''), fill: 'none', stroke: COL[s], 'stroke-width': s === 'All engines' ? 3 : 1.75 });
+      pts.forEach(function (p) {
+        var c = mk('circle', { cx: p.x, cy: p.y, r: s === 'All engines' ? 4.5 : 3.5, fill: COL[s] });
+        c.addEventListener('pointerenter', function (ev) {
+          tip.textContent = s + ', week of ' + fmtDate(p.week) + ': ' + p.w.pct + '% (' + p.w.named + ' of ' + p.w.answers + ')';
+          tip.hidden = false;
+          var b = box.getBoundingClientRect();
+          tip.style.left = Math.min(Math.max(0, ev.clientX - b.left + 10), b.width - tip.offsetWidth) + 'px';
+          tip.style.top = Math.max(0, ev.clientY - b.top - 34) + 'px';
+        });
+        c.addEventListener('pointerleave', function () { tip.hidden = true; });
+      });
+      var last = pts[pts.length - 1];
+      var lt = mk('text', { x: last.x + 7, y: last.y + 4 }); lt.textContent = last.w.pct + '%'; lt.style.fill = COL[s];
+    });
+    box.append(svg, tip);
+  }
+})();
+</script>
+</body>
+</html>
