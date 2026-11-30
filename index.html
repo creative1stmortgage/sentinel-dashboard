@@ -7,9 +7,10 @@
 <title>Sentinel AI Visibility | Creative 1st Mortgage</title>
 <style>
 :root {
-  --fg: #1d2330; --muted: #5d6676; --bg: #ffffff; --panel: #f6f7f9; --line: #e2e5ea;
-  --ok: #1f7a4d; --bad: #b3261e; --warn: #b26a00;
-  --c0: #2f6fdf; --c1: #d9822b; --c2: #2a9d8f; --grid: #eceef2;
+  color-scheme: dark;
+  --fg: #e8eaef; --muted: #9aa3b2; --bg: #12151b; --panel: #1b1f27; --line: #2c323d;
+  --ok: #4cc38a; --bad: #f2716b; --warn: #e0a04a;
+  --c0: #5b9bff; --c1: #f0a45b; --c2: #3cc9b8; --grid: #262b35; --axis: #3a414d; --bar: #4a5260;
   --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
 * { box-sizing: border-box; }
@@ -33,7 +34,7 @@ section { display: grid; gap: 10px; min-width: 0; }
 .chart { position: relative; }
 .chart svg { display: block; width: 100%; height: 260px; overflow: visible; }
 .chart text { fill: var(--muted); font-size: 12px; font-family: var(--sans); }
-.tip { position: absolute; pointer-events: none; background: #fff; border: 1px solid var(--line); box-shadow: 0 4px 14px rgba(0,0,0,.12); border-radius: 8px; padding: 6px 8px; font-size: 12px; white-space: nowrap; }
+.tip { position: absolute; pointer-events: none; background: var(--panel); color: var(--fg); border: 1px solid var(--line); box-shadow: 0 4px 14px rgba(0,0,0,.45); border-radius: 8px; padding: 6px 8px; font-size: 12px; white-space: nowrap; }
 .tablewrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 10px; }
 table { border-collapse: collapse; width: 100%; font-size: 13px; font-variant-numeric: tabular-nums; }
 th, td { padding: 8px 10px; text-align: left; border-bottom: 1px solid var(--line); vertical-align: top; }
@@ -48,7 +49,7 @@ ul.gaps { margin: 0; padding-left: 1.2em; display: grid; gap: 4px; }
 .bars { display: grid; gap: 6px; }
 .bar { display: grid; grid-template-columns: minmax(130px, 34%) 1fr 3ch; gap: 10px; align-items: center; font-size: 13px; }
 .track { height: 12px; background: var(--grid); border-radius: 3px; overflow: hidden; }
-.fill { height: 100%; border-radius: 3px; background: #a7adb8; }
+.fill { height: 100%; border-radius: 3px; background: var(--bar); }
 .fill.own { background: var(--c0); }
 .n { text-align: right; font-variant-numeric: tabular-nums; }
 details { font-size: 13px; color: var(--muted); }
@@ -169,6 +170,11 @@ details ul { margin: 8px 0 0; padding-left: 1.2em; display: grid; gap: 4px; max-
 
     scopes.forEach(function (s) { var sp = el('span'); var i = el('i'); i.style.background = COL[s]; sp.append(i, document.createTextNode(s)); $('legend').append(sp); });
     chart(d.runs, scopes);
+    var lastW = $('chart').clientWidth, rt;
+    window.addEventListener('resize', function () {
+      clearTimeout(rt);
+      rt = setTimeout(function () { var w = $('chart').clientWidth; if (w !== lastW) { lastW = w; $('chart').replaceChildren(); chart(d.runs, scopes); } }, 150);
+    });
 
     var sorted = grid.slice().sort(function (a, b) { return engCount(b) - engCount(a) || a.q.localeCompare(b.q); });
     sorted.forEach(function (g) {
@@ -223,7 +229,7 @@ details ul { margin: 8px 0 0; padding-left: 1.2em; display: grid; gap: 4px; max-
       mk('line', { x1: m.l, x2: W - m.r, y1: y(g), y2: y(g), stroke: 'var(--grid)' });
       var lt = mk('text', { x: m.l - 6, y: y(g) + 4, 'text-anchor': 'end' }); lt.textContent = g + '%';
     }
-    mk('line', { x1: m.l, x2: W - m.r, y1: H - m.b, y2: H - m.b, stroke: '#c9ced6' });
+    mk('line', { x1: m.l, x2: W - m.r, y1: H - m.b, y2: H - m.b, stroke: 'var(--axis)' });
     var step = Math.max(1, Math.ceil(runs.length / Math.max(2, Math.floor(W / 90))));
     runs.forEach(function (r, i) { if (i % step) return; var xt = mk('text', { x: x(t[i]), y: H - 8, 'text-anchor': 'middle' }); xt.textContent = fmtShort(r.week); });
     var tip = el('div', 'tip'); tip.hidden = true;
