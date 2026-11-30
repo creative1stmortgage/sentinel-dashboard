@@ -22,6 +22,9 @@ p { margin: 0; }
 .muted { color: var(--muted); font-size: 13px; }
 .take { font-size: 16px; max-width: 72ch; }
 .head { display: grid; gap: 8px; }
+.brand { display: flex; align-items: center; gap: 14px; }
+.brand img { width: 80px; height: 80px; border-radius: 50%; flex: none; box-shadow: 0 0 0 1px var(--line); }
+.brand .org { font-size: 13px; color: var(--muted); letter-spacing: .04em; text-transform: uppercase; }
 .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; }
 .tile { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; display: grid; gap: 4px; }
 .tile .label { font-size: 13px; color: var(--muted); }
@@ -60,7 +63,10 @@ details ul { margin: 8px 0 0; padding-left: 1.2em; display: grid; gap: 4px; max-
 <body>
 <div class="wrap">
   <header class="head">
-    <h1>Sentinel AI Visibility</h1>
+    <div class="brand">
+      <img src="logo.png" alt="Creative 1st Mortgage logo" width="80" height="80">
+      <div><div class="org">Creative 1st Mortgage</div><h1>Sentinel AI Visibility</h1></div>
+    </div>
     <p class="take" id="take">Loading the latest results…</p>
     <p class="muted">Creative 1st Mortgage in ChatGPT, Gemini and Perplexity answers to 30 St. Petersburg mortgage questions, asked weekly by Keyword.com. Latest run: <span id="lastrun">—</span>.</p>
   </header>
