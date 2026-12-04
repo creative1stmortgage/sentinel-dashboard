@@ -647,5 +647,15 @@
    "mentions": 5,
    "is_own": false
   }
+ ],
+ "loop": [
+  {
+   "week": "2026-12-04",
+   "summary": "The loop is set up. The first scored report lands Monday, Dec 7.",
+   "moved": "Nothing scored yet. The broker page FAQ schema was republished Dec 4, so Dec 7 is the first read on it.",
+   "next_gap": "Picked on the first Monday run.",
+   "brief": "",
+   "waiting": "Answer the 8 interview questions for the down payment assistance page\nYes or no: add the reviews question to the broker page FAQ"
+  }
  ]
 }

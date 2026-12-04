@@ -58,6 +58,13 @@ ul.gaps { margin: 0; padding-left: 1.2em; display: grid; gap: 4px; }
 details { font-size: 13px; color: var(--muted); }
 details ul { margin: 8px 0 0; padding-left: 1.2em; display: grid; gap: 4px; max-width: 75ch; }
 .err { color: var(--bad); }
+[hidden] { display: none !important; }
+.loop { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; display: grid; gap: 8px; }
+.loop .sum { font-size: 15px; max-width: 72ch; }
+.loop dl { display: grid; grid-template-columns: minmax(96px, max-content) 1fr; gap: 6px 14px; margin: 0; font-size: 13px; }
+.loop dt { color: var(--muted); }
+.loop dd { margin: 0; overflow-wrap: anywhere; }
+.loop dd ul { margin: 0; padding-left: 1.1em; display: grid; gap: 2px; }
 </style>
 </head>
 <body>
@@ -72,6 +79,16 @@ details ul { margin: 8px 0 0; padding-left: 1.2em; display: grid; gap: 4px; max-
   </header>
 
   <div class="tiles" id="tiles"></div>
+
+  <section id="loopsec" hidden>
+    <h2>Monday loop report</h2>
+    <p class="muted">Written each Monday by the AEO loop: what moved since last week, the next gap it picked, and what is waiting on Ryan. Open asks also show on the Daily View as GHL tasks.</p>
+    <div class="loop" id="loop"></div>
+    <details id="loopolder" hidden>
+      <summary>Earlier reports</summary>
+      <ul id="loopolderlist"></ul>
+    </details>
+  </section>
 
   <section>
     <h2>Share of answers that name us, by week</h2>
@@ -141,6 +158,7 @@ details ul { margin: 8px 0 0; padding-left: 1.2em; display: grid; gap: 4px; max-
   }
 
   function draw(d) {
+    try { loop(d.loop || []); } catch (e) {}
     var grid = d.latest;
     var scopes = ['All engines'].concat(ENG);
     var byEng = scopes.map(function (s) {
@@ -213,6 +231,30 @@ details ul { margin: 8px 0 0; padding-left: 1.2em; display: grid; gap: 4px; max-
       row.append(name, track, el('div', 'n', String(l.mentions)));
       $('lenders').append(row);
     });
+  }
+
+  function loop(reports) {
+    if (!reports.length) return;
+    var rs = reports.slice().sort(function (a, b) { return String(b.week).localeCompare(String(a.week)); });
+    var r = rs[0], box = $('loop');
+    box.append(el('div', 'muted', 'Week of ' + fmtDate(String(r.week))));
+    box.append(el('p', 'sum', r.summary || ''));
+    var dl = el('dl');
+    [['What moved', r.moved], ['Next gap', r.next_gap], ['Brief', r.brief]].forEach(function (p) {
+      if (!p[1]) return;
+      dl.append(el('dt', null, p[0]), el('dd', null, p[1]));
+    });
+    var items = String(r.waiting || '').split('\n').map(function (t) { return t.trim(); }).filter(Boolean);
+    var dd = el('dd');
+    if (items.length) { var ul = el('ul'); items.forEach(function (t) { ul.append(el('li', null, t)); }); dd.append(ul); }
+    else dd.textContent = 'Nothing this week.';
+    dl.append(el('dt', null, 'Waiting on Ryan'), dd);
+    box.append(dl);
+    if (rs.length > 1) {
+      rs.slice(1, 13).forEach(function (o) { $('loopolderlist').append(el('li', null, fmtDate(String(o.week)) + ': ' + (o.summary || ''))); });
+      $('loopolder').hidden = false;
+    }
+    $('loopsec').hidden = false;
   }
 
   function chart(runs, scopes) {
