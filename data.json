@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T04:33:57Z",
+ "updated": "2026-12-07T04:31:17Z",
  "runs": [
   {
    "week": "2026-09-28",
@@ -45,6 +45,23 @@
     "ChatGPT": {
      "named": 14,
      "answers": 36
+    }
+   }
+  },
+  {
+   "week": "2026-11-30",
+   "engines": {
+    "ChatGPT": {
+     "named": 4,
+     "answers": 6
+    },
+    "Gemini": {
+     "named": 0,
+     "answers": 6
+    },
+    "Perplexity": {
+     "named": 4,
+     "answers": 6
     }
    }
   }
@@ -108,7 +125,7 @@
    "q": "Which mortgage companies in St. Petersburg have strong customer reviews?",
    "ChatGPT": {
     "named": true,
-    "rank": 2,
+    "rank": 3,
     "cited": false
    },
    "Gemini": {
@@ -118,16 +135,16 @@
    },
    "Perplexity": {
     "named": true,
-    "rank": 2,
-    "cited": false
+    "rank": 3,
+    "cited": true
    }
   },
   {
    "q": "Who is a good mortgage broker for condo financing in St. Petersburg?",
    "ChatGPT": {
     "named": true,
-    "rank": 1,
-    "cited": false
+    "rank": 2,
+    "cited": true
    },
    "Gemini": {
     "named": false,
@@ -190,7 +207,7 @@
    },
    "Perplexity": {
     "named": true,
-    "rank": 1,
+    "rank": 8,
     "cited": true
    }
   },
@@ -316,8 +333,8 @@
    },
    "Perplexity": {
     "named": true,
-    "rank": 5,
-    "cited": true
+    "rank": 1,
+    "cited": false
    }
   },
   {
@@ -359,8 +376,8 @@
   {
    "q": "Who is a good VA mortgage broker in St. Petersburg?",
    "ChatGPT": {
-    "named": false,
-    "rank": null,
+    "named": true,
+    "rank": 3,
     "cited": false
    },
    "Gemini": {
@@ -369,9 +386,9 @@
     "cited": false
    },
    "Perplexity": {
-    "named": true,
-    "rank": 3,
-    "cited": true
+    "named": false,
+    "rank": null,
+    "cited": false
    }
   },
   {
@@ -594,57 +611,57 @@
  "lenders": [
   {
    "name": "Creative 1st Mortgage",
-   "mentions": 36,
+   "mentions": 44,
    "is_own": true
   },
   {
    "name": "Gateway Capital Mortgage",
-   "mentions": 16,
+   "mentions": 23,
    "is_own": false
   },
   {
    "name": "CrossCountry Mortgage",
-   "mentions": 15,
+   "mentions": 19,
    "is_own": false
   },
   {
    "name": "Custom Rate Mortgage",
-   "mentions": 12,
-   "is_own": false
-  },
-  {
-   "name": "Savvy Mortgage Lending",
-   "mentions": 8,
+   "mentions": 13,
    "is_own": false
   },
   {
    "name": "DDA Mortgage",
-   "mentions": 7,
+   "mentions": 10,
+   "is_own": false
+  },
+  {
+   "name": "Savvy Mortgage Lending",
+   "mentions": 10,
    "is_own": false
   },
   {
    "name": "Team Stapleton Home Loans",
-   "mentions": 7,
+   "mentions": 9,
    "is_own": false
   },
   {
    "name": "Waterstone Mortgage",
+   "mentions": 8,
+   "is_own": false
+  },
+  {
+   "name": "Florida's VA Mortgage Center",
    "mentions": 7,
    "is_own": false
   },
   {
    "name": "Beacon Lending",
-   "mentions": 5,
+   "mentions": 6,
    "is_own": false
   },
   {
-   "name": "First Commerce Financial",
-   "mentions": 5,
-   "is_own": false
-  },
-  {
-   "name": "Suncoast Credit Union",
-   "mentions": 5,
+   "name": "Homeowners Financial Group",
+   "mentions": 6,
    "is_own": false
   }
  ],
@@ -656,6 +673,14 @@
    "next_gap": "Picked on the first Monday run.",
    "brief": "",
    "waiting": "Answer the 8 interview questions for the down payment assistance page\nYes or no: add the reviews question to the broker page FAQ"
+  },
+  {
+   "week": "2026-12-07",
+   "summary": "Only 6 of 30 questions ran this week. On those 6 we were named in 8 of 18 answers, same as last week: ChatGPT 4 of 6, Perplexity 4 of 6, Gemini 0 of 6. Three-month visibility is 24.3%, flat against 23.0%.",
+   "moved": "Too early to score. The Dec 4 fixes (first-time buyer programs, low down payment, bank statement, broker page FAQ) are 3 days old, and their questions last ran Nov 28, before the fixes. Their next run is Dec 28.",
+   "next_gap": "How much house can I afford in St. Petersburg, Florida?",
+   "brief": "2026-12-07-claude-aeo-loop-how-much-house-can-i-afford-st-petersburg.md",
+   "waiting": "AEO: Set all 30 panel questions to run weekly in Keyword.com? (yes/no)\nAEO: New affordability post at a new URL, tax post stays put? (yes/no)\nAEO: answer the 8 interview questions (down payment assistance page) (open since Dec 4)\nAEO: OK to add the reviews question to the broker page FAQ? (yes/no) (open since Dec 4)"
   }
  ]
 }
