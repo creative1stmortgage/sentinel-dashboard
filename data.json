@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T04:31:17Z",
+ "updated": "2026-12-10T12:28:00Z",
  "runs": [
   {
    "week": "2026-09-28",
@@ -64,6 +64,23 @@
      "answers": 6
     }
    }
+  },
+  {
+   "week": "2026-12-07",
+   "engines": {
+    "Perplexity": {
+     "named": 17,
+     "answers": 30
+    },
+    "Gemini": {
+     "named": 1,
+     "answers": 30
+    },
+    "ChatGPT": {
+     "named": 12,
+     "answers": 30
+    }
+   }
   }
  ],
  "latest": [
@@ -71,17 +88,17 @@
    "q": "Which St. Petersburg mortgage broker is good with difficult or unusual loan scenarios?",
    "ChatGPT": {
     "named": true,
-    "rank": 2,
+    "rank": 4,
     "cited": false
    },
    "Gemini": {
-    "named": true,
-    "rank": 2,
-    "cited": true
+    "named": false,
+    "rank": null,
+    "cited": false
    },
    "Perplexity": {
     "named": true,
-    "rank": 1,
+    "rank": 6,
     "cited": true
    }
   },
@@ -93,9 +110,9 @@
     "cited": true
    },
    "Gemini": {
-    "named": true,
-    "rank": 1,
-    "cited": true
+    "named": false,
+    "rank": null,
+    "cited": false
    },
    "Perplexity": {
     "named": true,
@@ -113,7 +130,7 @@
    "Gemini": {
     "named": true,
     "rank": 1,
-    "cited": false
+    "cited": true
    },
    "Perplexity": {
     "named": true,
@@ -125,7 +142,7 @@
    "q": "Which mortgage companies in St. Petersburg have strong customer reviews?",
    "ChatGPT": {
     "named": true,
-    "rank": 3,
+    "rank": 2,
     "cited": false
    },
    "Gemini": {
@@ -135,8 +152,8 @@
    },
    "Perplexity": {
     "named": true,
-    "rank": 3,
-    "cited": true
+    "rank": 4,
+    "cited": false
    }
   },
   {
@@ -153,7 +170,7 @@
    },
    "Perplexity": {
     "named": true,
-    "rank": 1,
+    "rank": 2,
     "cited": true
    }
   },
@@ -170,9 +187,9 @@
     "cited": false
    },
    "Perplexity": {
-    "named": true,
-    "rank": 9,
-    "cited": true
+    "named": false,
+    "rank": null,
+    "cited": false
    }
   },
   {
@@ -206,8 +223,8 @@
     "cited": false
    },
    "Perplexity": {
-    "named": true,
-    "rank": 8,
+    "named": false,
+    "rank": null,
     "cited": true
    }
   },
@@ -225,7 +242,7 @@
    },
    "Perplexity": {
     "named": true,
-    "rank": 1,
+    "rank": 2,
     "cited": true
    }
   },
@@ -243,7 +260,7 @@
    },
    "Perplexity": {
     "named": true,
-    "rank": 1,
+    "rank": 2,
     "cited": true
    }
   },
@@ -260,8 +277,8 @@
     "cited": false
    },
    "Perplexity": {
-    "named": true,
-    "rank": 2,
+    "named": false,
+    "rank": null,
     "cited": true
    }
   },
@@ -278,16 +295,16 @@
     "cited": false
    },
    "Perplexity": {
-    "named": true,
-    "rank": 3,
-    "cited": true
+    "named": false,
+    "rank": null,
+    "cited": false
    }
   },
   {
    "q": "Should I use a mortgage broker or a bank to buy a home in St. Petersburg?",
    "ChatGPT": {
     "named": true,
-    "rank": 2,
+    "rank": 3,
     "cited": false
    },
    "Gemini": {
@@ -296,9 +313,9 @@
     "cited": false
    },
    "Perplexity": {
-    "named": false,
-    "rank": null,
-    "cited": false
+    "named": true,
+    "rank": 4,
+    "cited": true
    }
   },
   {
@@ -315,7 +332,7 @@
    },
    "Perplexity": {
     "named": true,
-    "rank": 1,
+    "rank": 6,
     "cited": true
    }
   },
@@ -333,7 +350,7 @@
    },
    "Perplexity": {
     "named": true,
-    "rank": 1,
+    "rank": 4,
     "cited": false
    }
   },
@@ -341,7 +358,25 @@
    "q": "Who can help me get pre-approved for a mortgage in St. Petersburg?",
    "ChatGPT": {
     "named": true,
-    "rank": 3,
+    "rank": 2,
+    "cited": false
+   },
+   "Gemini": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Perplexity": {
+    "named": true,
+    "rank": 1,
+    "cited": true
+   }
+  },
+  {
+   "q": "Who is a good DSCR lender or mortgage broker in St. Petersburg?",
+   "ChatGPT": {
+    "named": true,
+    "rank": 2,
     "cited": true
    },
    "Gemini": {
@@ -350,27 +385,9 @@
     "cited": false
    },
    "Perplexity": {
-    "named": false,
-    "rank": null,
-    "cited": false
-   }
-  },
-  {
-   "q": "Who is a good DSCR lender or mortgage broker in St. Petersburg?",
-   "ChatGPT": {
     "named": true,
     "rank": 1,
-    "cited": false
-   },
-   "Gemini": {
-    "named": false,
-    "rank": null,
-    "cited": false
-   },
-   "Perplexity": {
-    "named": false,
-    "rank": null,
-    "cited": false
+    "cited": true
    }
   },
   {
@@ -404,8 +421,8 @@
     "cited": false
    },
    "Perplexity": {
-    "named": false,
-    "rank": null,
+    "named": true,
+    "rank": 1,
     "cited": false
    }
   },
@@ -413,7 +430,7 @@
    "q": "Who is the best mortgage lender for a first-time homebuyer in St. Petersburg?",
    "ChatGPT": {
     "named": true,
-    "rank": 4,
+    "rank": 2,
     "cited": false
    },
    "Gemini": {
@@ -422,8 +439,8 @@
     "cited": false
    },
    "Perplexity": {
-    "named": false,
-    "rank": null,
+    "named": true,
+    "rank": 1,
     "cited": false
    }
   },
@@ -460,7 +477,7 @@
    "Perplexity": {
     "named": false,
     "rank": null,
-    "cited": false
+    "cited": true
    }
   },
   {
@@ -494,9 +511,9 @@
     "cited": false
    },
    "Perplexity": {
-    "named": false,
-    "rank": null,
-    "cited": false
+    "named": true,
+    "rank": 5,
+    "cited": true
    }
   },
   {
@@ -602,66 +619,66 @@
     "cited": false
    },
    "Perplexity": {
-    "named": false,
-    "rank": null,
-    "cited": false
+    "named": true,
+    "rank": 1,
+    "cited": true
    }
   }
  ],
  "lenders": [
   {
    "name": "Creative 1st Mortgage",
-   "mentions": 44,
+   "mentions": 74,
    "is_own": true
   },
   {
    "name": "Gateway Capital Mortgage",
-   "mentions": 23,
+   "mentions": 37,
    "is_own": false
   },
   {
    "name": "CrossCountry Mortgage",
-   "mentions": 19,
+   "mentions": 28,
    "is_own": false
   },
   {
    "name": "Custom Rate Mortgage",
-   "mentions": 13,
+   "mentions": 21,
    "is_own": false
   },
   {
    "name": "DDA Mortgage",
-   "mentions": 10,
+   "mentions": 17,
    "is_own": false
   },
   {
    "name": "Savvy Mortgage Lending",
-   "mentions": 10,
-   "is_own": false
-  },
-  {
-   "name": "Team Stapleton Home Loans",
-   "mentions": 9,
+   "mentions": 15,
    "is_own": false
   },
   {
    "name": "Waterstone Mortgage",
-   "mentions": 8,
+   "mentions": 15,
    "is_own": false
   },
   {
-   "name": "Florida's VA Mortgage Center",
-   "mentions": 7,
+   "name": "Team Stapleton Home Loans",
+   "mentions": 14,
    "is_own": false
   },
   {
-   "name": "Beacon Lending",
-   "mentions": 6,
+   "name": "City of St. Petersburg",
+   "mentions": 13,
+   "is_own": false
+  },
+  {
+   "name": "NEXA Lending",
+   "mentions": 11,
    "is_own": false
   },
   {
    "name": "Homeowners Financial Group",
-   "mentions": 6,
+   "mentions": 10,
    "is_own": false
   }
  ],
