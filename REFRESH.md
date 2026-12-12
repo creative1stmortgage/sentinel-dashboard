@@ -19,5 +19,6 @@ names, no client details, nothing about keys or security.
    - Run `python report.py report.json`.
    - If there is no new report since the last refresh, skip this step. Do not write one yourself.
 4. Commit data.json and push to main. The page updates a minute or two later.
+   Pull first (Ryan, 2026-12-12): before you push, run git pull --rebase. If data.json conflicts because a cloud backup already refreshed the page, keep whichever copy has the newer "updated" time, then push.
 
 `report.json` and `incoming.json` are scratch files and stay out of git.
