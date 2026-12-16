@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T12:28:00Z",
+ "updated": "2026-12-14T04:40:49Z",
  "runs": [
   {
    "week": "2026-09-28",
@@ -69,16 +69,16 @@
    "week": "2026-12-07",
    "engines": {
     "Perplexity": {
-     "named": 17,
-     "answers": 30
+     "named": 21,
+     "answers": 36
     },
     "Gemini": {
      "named": 1,
-     "answers": 30
+     "answers": 36
     },
     "ChatGPT": {
-     "named": 12,
-     "answers": 30
+     "named": 16,
+     "answers": 36
     }
    }
   }
@@ -160,7 +160,7 @@
    "q": "Who is a good mortgage broker for condo financing in St. Petersburg?",
    "ChatGPT": {
     "named": true,
-    "rank": 2,
+    "rank": 1,
     "cited": true
    },
    "Gemini": {
@@ -170,7 +170,7 @@
    },
    "Perplexity": {
     "named": true,
-    "rank": 2,
+    "rank": 1,
     "cited": true
    }
   },
@@ -223,8 +223,8 @@
     "cited": false
    },
    "Perplexity": {
-    "named": false,
-    "rank": null,
+    "named": true,
+    "rank": 1,
     "cited": true
    }
   },
@@ -341,7 +341,7 @@
    "ChatGPT": {
     "named": true,
     "rank": 1,
-    "cited": false
+    "cited": true
    },
    "Gemini": {
     "named": false,
@@ -350,7 +350,7 @@
    },
    "Perplexity": {
     "named": true,
-    "rank": 4,
+    "rank": 1,
     "cited": false
    }
   },
@@ -394,7 +394,7 @@
    "q": "Who is a good VA mortgage broker in St. Petersburg?",
    "ChatGPT": {
     "named": true,
-    "rank": 3,
+    "rank": 4,
     "cited": false
    },
    "Gemini": {
@@ -628,42 +628,42 @@
  "lenders": [
   {
    "name": "Creative 1st Mortgage",
-   "mentions": 74,
+   "mentions": 82,
    "is_own": true
   },
   {
    "name": "Gateway Capital Mortgage",
-   "mentions": 37,
+   "mentions": 44,
    "is_own": false
   },
   {
    "name": "CrossCountry Mortgage",
-   "mentions": 28,
+   "mentions": 33,
    "is_own": false
   },
   {
    "name": "Custom Rate Mortgage",
-   "mentions": 21,
+   "mentions": 24,
    "is_own": false
   },
   {
    "name": "DDA Mortgage",
-   "mentions": 17,
+   "mentions": 18,
    "is_own": false
   },
   {
    "name": "Savvy Mortgage Lending",
-   "mentions": 15,
-   "is_own": false
-  },
-  {
-   "name": "Waterstone Mortgage",
-   "mentions": 15,
+   "mentions": 18,
    "is_own": false
   },
   {
    "name": "Team Stapleton Home Loans",
-   "mentions": 14,
+   "mentions": 18,
+   "is_own": false
+  },
+  {
+   "name": "Waterstone Mortgage",
+   "mentions": 17,
    "is_own": false
   },
   {
@@ -672,13 +672,13 @@
    "is_own": false
   },
   {
-   "name": "NEXA Lending",
-   "mentions": 11,
+   "name": "Florida's VA Mortgage Center",
+   "mentions": 12,
    "is_own": false
   },
   {
    "name": "Homeowners Financial Group",
-   "mentions": 10,
+   "mentions": 12,
    "is_own": false
   }
  ],
@@ -698,6 +698,14 @@
    "next_gap": "How much house can I afford in St. Petersburg, Florida?",
    "brief": "2026-12-07-claude-aeo-loop-how-much-house-can-i-afford-st-petersburg.md",
    "waiting": "AEO: Set all 30 panel questions to run weekly in Keyword.com? (yes/no)\nAEO: answer the 8 interview questions (down payment assistance page) (open since Dec 4)\nAEO: OK to add the reviews question to the broker page FAQ? (yes/no) (open since Dec 4)"
+  },
+  {
+   "week": "2026-12-14",
+   "summary": "All 30 questions ran this week for the first time. Named in 33.0% of answers: ChatGPT 41.9%, Perplexity 54.3%, Gemini 2.8%. Three-month visibility is 27.0%, up from 23.0% on Dec 4.",
+   "moved": "Dec 4 fixes, 10 days old: first-time buyer programs and bank statement questions moved from not named to named on Perplexity. Little or no money down did not move yet (0 of 3). Next full score after 3 weeks, Dec 28.",
+   "next_gap": "Does a property have to be tenant-occupied to qualify for a DSCR loan?",
+   "brief": "2026-12-14-claude-aeo-loop-dscr-no-tenant-st-petersburg.md",
+   "waiting": "AEO: Send the DSCR numbers for the vacant-property post\nAEO: answer the 8 interview questions (down payment assistance page) (open since Dec 4)"
   }
  ]
 }
