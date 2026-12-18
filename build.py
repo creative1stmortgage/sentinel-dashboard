@@ -5,12 +5,15 @@ Usage: python build.py incoming.json
 incoming.json shape:
 {
   "executions": [
-    {"prompt": "...", "engine": "chatgpt_gui", "executed_at": "2026-12-07T03:00:04Z",
-     "found": true, "rank": 2, "cited": false}
+    {"id": "36eac602-6057-...", "prompt": "...", "engine": "chatgpt_gui",
+     "executed_at": "2026-12-07T03:00:04Z", "found": true, "rank": 2, "cited": false}
   ],
   "lenders": [{"name": "Gateway Capital Mortgage", "mentions": 13, "is_own": false}]
 }
-executions: every row from aiv_list_executions (domain 7402, timeframe 7d).
+executions: every row from aiv_list_executions (domain 7402, timeframe 7d); "id" is its execution_id.
+Week totals ADD answers not seen before (tracked by id in data["seen"]), so a pull that covers only
+part of a week never shrinks that week (Q-063, Ryan 2026-12-18). Weeks saved before ids were kept
+("legacy") are only replaced when the pull has at least as many answers for that engine.
 lenders: every brand from aiv_competitors (domain 7402, timeframe 30d), current.mentions.
 """
 import json
@@ -38,16 +41,47 @@ def main(path):
     if not rows:
         sys.exit("No executions in the incoming file; nothing changed.")
 
-    # Week totals: every answer in each week, per engine.
-    weeks = {}
+    # Week totals: add answers not already counted (by execution id), per week and engine.
+    def key(r):
+        k = r.get("id")
+        return (str(k) if k not in (None, "") else f'{r["prompt"]}|{r["engine"]}|{r["executed_at"]}')[:36]
+    by_week = {}
     for r in rows:
-        e = weeks.setdefault(week_of(r["executed_at"]), {}).setdefault(ENGINE[r["engine"]], {"named": 0, "answers": 0})
-        e["answers"] += 1
-        e["named"] += 1 if r["found"] else 0
+        by_week.setdefault(week_of(r["executed_at"]), []).append(r)
     runs = {r["week"]: r for r in data["runs"]}
-    for w, engines in weeks.items():
-        runs[w] = {"week": w, "engines": engines}
+    seen = data.setdefault("seen", {})
+    weeks = {}
+    for w, wrows in by_week.items():
+        run = runs.setdefault(w, {"week": w, "engines": {}})
+        legacy = w not in seen and bool(run["engines"])
+        ids = set(seen.get(w, []))
+        if legacy:
+            inc = {}
+            for r in wrows:
+                e = inc.setdefault(ENGINE[r["engine"]], {"named": 0, "answers": 0})
+                e["answers"] += 1
+                e["named"] += 1 if r["found"] else 0
+            for eng, tot in inc.items():
+                have = run["engines"].get(eng, {"answers": 0})
+                if tot["answers"] >= have["answers"]:
+                    run["engines"][eng] = tot
+                else:
+                    print(f"Kept week {w} {eng}: {have['answers']} saved answers, pull has only {tot['answers']}.")
+            ids |= {key(r) for r in wrows}
+        else:
+            for r in wrows:
+                k = key(r)
+                if k in ids:
+                    continue
+                ids.add(k)
+                e = run["engines"].setdefault(ENGINE[r["engine"]], {"named": 0, "answers": 0})
+                e["answers"] += 1
+                e["named"] += 1 if r["found"] else 0
+        seen[w] = sorted(ids)
+        weeks[w] = run["engines"]
     data["runs"] = sorted(runs.values(), key=lambda r: r["week"])
+    keep = {r["week"] for r in data["runs"]}
+    data["seen"] = {w: v for w, v in seen.items() if w in keep}
 
     # Newest answer per question and engine replaces that cell in the grid.
     newest = {}
@@ -66,7 +100,7 @@ def main(path):
         ls.sort(key=lambda l: -l["mentions"])
         data["lenders"] = [{"name": l["name"], "mentions": l["mentions"], "is_own": bool(l.get("is_own"))} for l in ls[:11]]
 
-    data["updated"] = max(r["executed_at"] for r in rows)
+    data["updated"] = max(data.get("updated", ""), max(r["executed_at"] for r in rows))
     json.dump(data, open("data.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     named = sum(1 for r in newest.values() if r["found"])
     print(f"Updated: {len(rows)} answers, {len(newest)} question-engine cells, {named} named. Weeks: {sorted(weeks)}")

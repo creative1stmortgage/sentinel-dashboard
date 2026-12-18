@@ -707,5 +707,27 @@
    "brief": "2026-12-14-claude-aeo-loop-dscr-no-tenant-st-petersburg.md",
    "waiting": "AEO: Send the DSCR numbers for the vacant-property post\nAEO: answer the 8 interview questions (down payment assistance page) (open since Dec 4)"
   }
- ]
+ ],
+ "seen": {
+  "2026-12-07": [
+   "22842a20-f3ab-5b87-9177-080452666d80",
+   "36eac602-6057-59dd-bda9-a6426fd47a3e",
+   "3e58d5d9-2ded-514e-9182-0da5fa9eb8fc",
+   "4d6f01e9-a312-57a1-9733-ec8d7e8b874c",
+   "53305189-2a6f-5cbb-8f8f-4c0fcd33dbab",
+   "61e19016-f0d0-5db3-896a-e03afccf74ca",
+   "63fdc7ab-75f4-57da-9322-f6a664800978",
+   "76593d19-fd9b-5617-ac1b-447d2141dc48",
+   "86947732-d984-51fc-936b-660c73341ebd",
+   "94fff2ae-4d77-583d-85f3-86caa746cfe3",
+   "9764577d-70dd-5e2a-912a-41acb7e1ec5d",
+   "9afc5387-16d2-5383-95f4-6b3eff963062",
+   "9bfdbca6-e902-5488-b58b-2ad2da5bf66b",
+   "a12e8b2a-8e88-5c67-b18e-93fc2e5bfe91",
+   "b2866184-dd1f-5d79-a009-d4e9cecff13c",
+   "c5c11c35-de79-553e-a7dc-096b4d1bded7",
+   "d3fdb86a-bdd8-5f62-8135-d3f23d0a4ebe",
+   "e906ce39-db7e-5ca7-968f-cbdd80ec50a8"
+  ]
+ }
 }
