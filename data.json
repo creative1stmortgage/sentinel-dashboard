@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T04:40:49Z",
+ "updated": "2026-12-21T04:37:51Z",
  "runs": [
   {
    "week": "2026-09-28",
@@ -81,6 +81,23 @@
      "answers": 36
     }
    }
+  },
+  {
+   "week": "2026-12-14",
+   "engines": {
+    "ChatGPT": {
+     "named": 10,
+     "answers": 30
+    },
+    "Gemini": {
+     "named": 3,
+     "answers": 30
+    },
+    "Perplexity": {
+     "named": 19,
+     "answers": 30
+    }
+   }
   }
  ],
  "latest": [
@@ -88,17 +105,17 @@
    "q": "Which St. Petersburg mortgage broker is good with difficult or unusual loan scenarios?",
    "ChatGPT": {
     "named": true,
-    "rank": 4,
-    "cited": false
+    "rank": 1,
+    "cited": true
    },
    "Gemini": {
-    "named": false,
-    "rank": null,
-    "cited": false
+    "named": true,
+    "rank": 1,
+    "cited": true
    },
    "Perplexity": {
     "named": true,
-    "rank": 6,
+    "rank": 1,
     "cited": true
    }
   },
@@ -106,13 +123,13 @@
    "q": "Who is a good mortgage broker for real estate investors in St. Petersburg?",
    "ChatGPT": {
     "named": true,
-    "rank": 1,
-    "cited": true
+    "rank": 2,
+    "cited": false
    },
    "Gemini": {
-    "named": false,
-    "rank": null,
-    "cited": false
+    "named": true,
+    "rank": 1,
+    "cited": true
    },
    "Perplexity": {
     "named": true,
@@ -124,8 +141,8 @@
    "q": "Who is a good mortgage broker for self-employed borrowers in St. Petersburg?",
    "ChatGPT": {
     "named": true,
-    "rank": 2,
-    "cited": false
+    "rank": 1,
+    "cited": true
    },
    "Gemini": {
     "named": true,
@@ -142,7 +159,7 @@
    "q": "Which mortgage companies in St. Petersburg have strong customer reviews?",
    "ChatGPT": {
     "named": true,
-    "rank": 2,
+    "rank": 1,
     "cited": false
    },
    "Gemini": {
@@ -152,7 +169,7 @@
    },
    "Perplexity": {
     "named": true,
-    "rank": 4,
+    "rank": 1,
     "cited": false
    }
   },
@@ -170,7 +187,7 @@
    },
    "Perplexity": {
     "named": true,
-    "rank": 1,
+    "rank": 2,
     "cited": true
    }
   },
@@ -205,8 +222,8 @@
     "cited": false
    },
    "Perplexity": {
-    "named": true,
-    "rank": 1,
+    "named": false,
+    "rank": null,
     "cited": true
    }
   },
@@ -223,8 +240,8 @@
     "cited": false
    },
    "Perplexity": {
-    "named": true,
-    "rank": 1,
+    "named": false,
+    "rank": null,
     "cited": true
    }
   },
@@ -256,6 +273,24 @@
    "Gemini": {
     "named": false,
     "rank": null,
+    "cited": true
+   },
+   "Perplexity": {
+    "named": true,
+    "rank": 1,
+    "cited": true
+   }
+  },
+  {
+   "q": "How do VA home loans work in St. Petersburg, Florida?",
+   "ChatGPT": {
+    "named": false,
+    "rank": null,
+    "cited": true
+   },
+   "Gemini": {
+    "named": false,
+    "rank": null,
     "cited": false
    },
    "Perplexity": {
@@ -265,47 +300,11 @@
    }
   },
   {
-   "q": "How do VA home loans work in St. Petersburg, Florida?",
-   "ChatGPT": {
-    "named": false,
-    "rank": null,
-    "cited": false
-   },
-   "Gemini": {
-    "named": false,
-    "rank": null,
-    "cited": false
-   },
-   "Perplexity": {
-    "named": false,
-    "rank": null,
-    "cited": true
-   }
-  },
-  {
    "q": "Is FHA or conventional financing better for a buyer in St. Petersburg?",
    "ChatGPT": {
     "named": false,
     "rank": null,
-    "cited": false
-   },
-   "Gemini": {
-    "named": false,
-    "rank": null,
-    "cited": false
-   },
-   "Perplexity": {
-    "named": false,
-    "rank": null,
-    "cited": false
-   }
-  },
-  {
-   "q": "Should I use a mortgage broker or a bank to buy a home in St. Petersburg?",
-   "ChatGPT": {
-    "named": true,
-    "rank": 3,
-    "cited": false
+    "cited": true
    },
    "Gemini": {
     "named": false,
@@ -315,6 +314,24 @@
    "Perplexity": {
     "named": true,
     "rank": 4,
+    "cited": true
+   }
+  },
+  {
+   "q": "Should I use a mortgage broker or a bank to buy a home in St. Petersburg?",
+   "ChatGPT": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Gemini": {
+    "named": false,
+    "rank": null,
+    "cited": false
+   },
+   "Perplexity": {
+    "named": false,
+    "rank": null,
     "cited": true
    }
   },
@@ -332,7 +349,7 @@
    },
    "Perplexity": {
     "named": true,
-    "rank": 6,
+    "rank": 1,
     "cited": true
    }
   },
@@ -341,7 +358,7 @@
    "ChatGPT": {
     "named": true,
     "rank": 1,
-    "cited": true
+    "cited": false
    },
    "Gemini": {
     "named": false,
@@ -350,7 +367,7 @@
    },
    "Perplexity": {
     "named": true,
-    "rank": 1,
+    "rank": 2,
     "cited": false
    }
   },
@@ -358,8 +375,8 @@
    "q": "Who can help me get pre-approved for a mortgage in St. Petersburg?",
    "ChatGPT": {
     "named": true,
-    "rank": 2,
-    "cited": false
+    "rank": 1,
+    "cited": true
    },
    "Gemini": {
     "named": false,
@@ -367,9 +384,9 @@
     "cited": false
    },
    "Perplexity": {
-    "named": true,
-    "rank": 1,
-    "cited": true
+    "named": false,
+    "rank": null,
+    "cited": false
    }
   },
   {
@@ -393,8 +410,8 @@
   {
    "q": "Who is a good VA mortgage broker in St. Petersburg?",
    "ChatGPT": {
-    "named": true,
-    "rank": 4,
+    "named": false,
+    "rank": null,
     "cited": false
    },
    "Gemini": {
@@ -403,17 +420,17 @@
     "cited": false
    },
    "Perplexity": {
-    "named": false,
-    "rank": null,
-    "cited": false
+    "named": true,
+    "rank": 2,
+    "cited": true
    }
   },
   {
    "q": "Who is the best mortgage broker in St. Petersburg, Florida?",
    "ChatGPT": {
     "named": true,
-    "rank": 2,
-    "cited": false
+    "rank": 1,
+    "cited": true
    },
    "Gemini": {
     "named": false,
@@ -459,7 +476,7 @@
    "Perplexity": {
     "named": false,
     "rank": null,
-    "cited": false
+    "cited": true
    }
   },
   {
@@ -529,9 +546,9 @@
     "cited": false
    },
    "Perplexity": {
-    "named": false,
-    "rank": null,
-    "cited": false
+    "named": true,
+    "rank": 6,
+    "cited": true
    }
   },
   {
@@ -547,9 +564,9 @@
     "cited": false
    },
    "Perplexity": {
-    "named": false,
-    "rank": null,
-    "cited": false
+    "named": true,
+    "rank": 1,
+    "cited": true
    }
   },
   {
@@ -620,7 +637,7 @@
    },
    "Perplexity": {
     "named": true,
-    "rank": 1,
+    "rank": 2,
     "cited": true
    }
   }
@@ -628,57 +645,57 @@
  "lenders": [
   {
    "name": "Creative 1st Mortgage",
-   "mentions": 82,
+   "mentions": 114,
    "is_own": true
   },
   {
    "name": "Gateway Capital Mortgage",
-   "mentions": 44,
+   "mentions": 57,
    "is_own": false
   },
   {
    "name": "CrossCountry Mortgage",
-   "mentions": 33,
+   "mentions": 44,
    "is_own": false
   },
   {
    "name": "Custom Rate Mortgage",
+   "mentions": 33,
+   "is_own": false
+  },
+  {
+   "name": "Savvy Mortgage Lending",
+   "mentions": 25,
+   "is_own": false
+  },
+  {
+   "name": "Waterstone Mortgage",
    "mentions": 24,
    "is_own": false
   },
   {
    "name": "DDA Mortgage",
-   "mentions": 18,
-   "is_own": false
-  },
-  {
-   "name": "Savvy Mortgage Lending",
-   "mentions": 18,
+   "mentions": 23,
    "is_own": false
   },
   {
    "name": "Team Stapleton Home Loans",
-   "mentions": 18,
-   "is_own": false
-  },
-  {
-   "name": "Waterstone Mortgage",
-   "mentions": 17,
+   "mentions": 23,
    "is_own": false
   },
   {
    "name": "City of St. Petersburg",
-   "mentions": 13,
-   "is_own": false
-  },
-  {
-   "name": "Florida's VA Mortgage Center",
-   "mentions": 12,
+   "mentions": 22,
    "is_own": false
   },
   {
    "name": "Homeowners Financial Group",
-   "mentions": 12,
+   "mentions": 16,
+   "is_own": false
+  },
+  {
+   "name": "Hands Mortgage Group",
+   "mentions": 15,
    "is_own": false
   }
  ],
@@ -728,6 +745,98 @@
    "c5c11c35-de79-553e-a7dc-096b4d1bded7",
    "d3fdb86a-bdd8-5f62-8135-d3f23d0a4ebe",
    "e906ce39-db7e-5ca7-968f-cbdd80ec50a8"
+  ],
+  "2026-12-14": [
+   "00694393-981b-5cac-807e-e9a7d19a8f01",
+   "00a7304c-827c-54b0-8442-d8126513c296",
+   "0238e205-f182-51cf-bb7e-8225e5af8b37",
+   "06078772-87d5-54f0-a061-b1d5de29e82a",
+   "0e49f64b-d976-5546-85a4-c6304d420269",
+   "0eba7542-9dcf-5e58-8113-29ec116c4001",
+   "0ec598a2-5c25-51d6-8aed-cd8723a27e76",
+   "0ecb8cfc-218a-5ea3-9219-cc71f01d830d",
+   "1142e04a-b05c-54da-a8e5-657887019f43",
+   "1474bf00-1668-569f-bd54-4e7b44b2f3ee",
+   "1e56604a-4d3b-5166-a843-d6f75db3b11c",
+   "22466365-7ec4-55b1-a8a1-b53c3cf0b5d2",
+   "23b0423c-6ea2-51ea-9da2-27359274a974",
+   "2fcb62ba-06b0-5ebf-b6a5-44d95506bb89",
+   "30a0f430-16e2-541e-accb-d4593ad4266f",
+   "3159b9b8-8eab-559c-8835-3e86450f8e76",
+   "3495747a-b65c-511d-b4d0-1f85e9eee70b",
+   "34d9e253-c7b4-5c96-9921-d3dd5356f9bd",
+   "37ea6667-761f-5006-a913-2e0ac9f1c627",
+   "3a8e7400-f744-5c11-ba64-26d6816cc10e",
+   "3cab44bf-42a8-597c-a40b-3360cb40ec9e",
+   "3d2e2716-9afb-58fb-b716-5db5704a5542",
+   "478a9686-7163-5319-b1e2-348f6566aced",
+   "486d2c9f-39e8-5fa6-a55c-0f9798a5f3da",
+   "4b027b09-92cd-5591-bdb5-db602b0d314a",
+   "4f84c2fc-6b1c-5894-8874-4f5f7eea48d8",
+   "510208fe-e831-5025-8af6-918320eaf5a2",
+   "527d8334-dcde-5787-a715-09f43cb2c8f9",
+   "52ba7eb2-dbfc-593a-859e-2829ab2a68bd",
+   "5555746c-8596-5e45-944c-fd9462587e79",
+   "56bfd13f-523d-58d4-a893-e20db1bc5783",
+   "5743ad9d-840d-516e-90a1-30d15cefa3b2",
+   "5d580e11-96e3-5a28-98eb-031c321dcab5",
+   "5fdc6fe3-0a71-569d-b866-755db2990ddd",
+   "60b40c28-f44f-5322-a25b-c6bef751faee",
+   "61c41dc7-15c7-5d93-97c3-6849d4be9084",
+   "61dd42db-45f6-5b19-804e-97ac5f83fa40",
+   "6896e1cb-569a-5171-8991-9dbbbbb3fca7",
+   "6c905915-94d7-5286-88f7-6e63a2fca328",
+   "6ee17a1a-6576-5fce-a94a-d15aa4a6209f",
+   "7414506e-31ee-59f1-b60d-642e20f8f914",
+   "77dcb860-b7f1-53ca-be8f-0a9768ae0f96",
+   "78050384-0c5e-5147-9432-349da391bc88",
+   "79817139-b364-566d-907b-5f0c9d3a19dc",
+   "7f3df81a-3edb-5a8b-9795-71c7c96ba09d",
+   "834d9a72-83cf-5ffe-82c3-56965c23dbfd",
+   "84d92553-362c-58f9-a971-63f6b9fd0dac",
+   "879d57f3-1557-52d6-adc9-d29b090c0407",
+   "8853fc14-eea6-5b85-bc91-8c65cc2a5012",
+   "8eefdb89-e8af-5e54-85b9-2749cbe35fc7",
+   "91eb9d9d-803c-578f-a348-38cb8d493cbc",
+   "9b0f64eb-8b51-5078-838a-c8fca3fd3e06",
+   "9da6cdb4-993d-526e-aebe-10714208e8bb",
+   "a42731c8-7098-5eb7-87d0-17ae850fdd11",
+   "a64186ef-eedb-5e22-88b9-3f67c7417ab1",
+   "a748730c-8642-5fe2-bc1b-64baa43d35e4",
+   "a8d81f77-fa29-51fc-a0f7-372f1340a6c6",
+   "abae237d-a42e-58e4-bb40-8a199fe2b6af",
+   "aea6c791-e5f9-5bd5-87b0-72f95eb6e769",
+   "b2f841ef-8273-5b0a-b745-0bce5a8d6e10",
+   "b536208b-1355-5c38-b55c-aa2ddd52f926",
+   "ba4db7bc-0980-5f97-8382-094f389abcaa",
+   "baf30ff2-b597-5ad7-a3fc-b069c17da542",
+   "c08248a1-08ad-5f7f-abaa-f5a321b6564d",
+   "c0a39dd2-758e-5c53-b62d-26851b7d32e4",
+   "c374972c-abbd-502e-9e16-34c34e1dc879",
+   "c3b255d3-50c9-59ca-af8c-02c3da0fb8f6",
+   "c488768b-4789-5c71-878a-0d474a324bcc",
+   "c4ad47f5-e259-5c71-b5ca-2f626809c1df",
+   "c63eb672-bbb3-58a2-864f-6e7a85d69a9a",
+   "c73dc768-65aa-5909-86c5-42e3b4c9e168",
+   "c86348de-9d91-591e-beef-f92f56612357",
+   "c923d8a1-a961-53a1-aeae-53c07eff9ebe",
+   "d5e93c1f-33cf-54cf-9275-6eb5817f943c",
+   "d656d19e-a0e9-5b35-a854-3e29984969be",
+   "da7664f4-0c6a-594c-87fa-57fe93b2480b",
+   "dd8b2912-3dc0-5d30-afcf-8c7b47bc5347",
+   "ddcce413-e364-598f-97fa-3645eaba00e5",
+   "e1d404a4-a348-50bb-88df-27c48c2f2153",
+   "e27a71cd-b485-5d80-8004-0720931b1fc5",
+   "e89d4c56-08e9-5051-bd4f-ca55ce676024",
+   "f264a57f-c904-59af-b2d9-cfac2489de4c",
+   "f3c4e95c-c94d-5eb2-b8c8-a72164de39b0",
+   "f7a1c462-5377-516b-8aee-b70a5a325f1b",
+   "f80c1509-4b24-5d49-97d7-44678d4e7125",
+   "f8d2ee6f-886c-50a7-a287-dc4d22872e9b",
+   "f9c28519-9bea-5a3a-bf27-0dab1b3a4784",
+   "fd0c3885-d24d-50b3-b070-d28b5cb019d5",
+   "fe0d442b-aae3-53ab-ba78-bbbe6b164bb5",
+   "ff02e5a6-ffe5-5de6-b721-16833e29fb9f"
   ]
  }
 }
