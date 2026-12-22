@@ -101,6 +101,8 @@ def main(path):
         data["lenders"] = [{"name": l["name"], "mentions": l["mentions"], "is_own": bool(l.get("is_own"))} for l in ls[:11]]
 
     data["updated"] = max(data.get("updated", ""), max(r["executed_at"] for r in rows))
+    # When this script last ran. "updated" is the age of the answers; the Bot Board needs the run itself (Q-127).
+    data["refreshed"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     json.dump(data, open("data.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     named = sum(1 for r in newest.values() if r["found"])
     print(f"Updated: {len(rows)} answers, {len(newest)} question-engine cells, {named} named. Weeks: {sorted(weeks)}")
