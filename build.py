@@ -24,7 +24,7 @@ ENGINE = {"chatgpt_gui": "ChatGPT", "google_gemini_gui": "Gemini", "perplexity_g
 NOT_LENDERS = {
     "FHA", "VA", "FEMA", "Fannie Mae", "Freddie Mac", "CFPB", "HUD", "Conventional", "Zillow",
     "Redfin", "Airbnb", "Realtor.com", "Florida Hometown Heroes", "Pinellas County",
-    "Pinellas County Housing Finance Authority", "USDA", "Florida Housing Finance Corporation",
+    "Pinellas County Housing Finance Authority", "USDA", "Florida Housing Finance Corporation", "City of St. Petersburg",
 }
 ET = timezone(timedelta(hours=-5))  # Eastern standard time; week buckets only
 

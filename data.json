@@ -684,11 +684,6 @@
    "is_own": false
   },
   {
-   "name": "City of St. Petersburg",
-   "mentions": 22,
-   "is_own": false
-  },
-  {
    "name": "Homeowners Financial Group",
    "mentions": 16,
    "is_own": false
@@ -696,6 +691,11 @@
   {
    "name": "Hands Mortgage Group",
    "mentions": 15,
+   "is_own": false
+  },
+  {
+   "name": "Florida's VA Mortgage Center",
+   "mentions": 14,
    "is_own": false
   }
  ],
